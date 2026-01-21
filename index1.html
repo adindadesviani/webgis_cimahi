@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>WebGIS Fasilitas Pendidikan Kota Cimahi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="Logo WebGIS" class="logo-img"/>
+        <span>WebGIS Cimahi</span>
+      </div>
+      <div class="nav-links">
+        <a href="#hero">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#peta">Peta</a>
+        <a href="#peta3d">Peta 3D</a>
+        <a href="#analisis">Analisis</a>
+        <a href="#kesimpulan">Kesimpulan</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="hero">
+    <div class="overlay">
+      <h1>WebGIS Persebaran Fasilitas Pendidikan</h1>
+      <p>Kota Cimahi • Interaktif • Informatif • Responsif</p>
+    </div>
+  </header>
+
+  <!-- Tentang -->
+  <section id="tentang" class="section card">
+    <h2>Tentang WebGIS</h2>
+    <p>Apa Itu WebGIS?
+      WebGIS (Web Geographic Information System) adalah sistem informasi geografis berbasis web yang memungkinkan pengguna untuk mengakses, menampilkan, dan menganalisis data spasial secara interaktif melalui internet. Dengan WebGIS, masyarakat tidak perlu menginstal aplikasi khusus cukup menggunakan browser untuk menjelajahi peta dan informasi yang tersedia.
+
+      Tujuan Pengembangan WebGIS Fasilitas Pendidikan Kota Cimahi dikembangkan sebagai sarana transparansi dan informasi publik mengenai persebaran fasilitas pendidikan di wilayah Cimahi untuk memberikan akses mudah bagi masyarakat untuk mengetahui lokasi sekolah di sekitar mereka, mendukung perencanaan pendidikan dan pemerataan fasilitas oleh pemerintah daerah, dan juga meningkatkan partisipasi masyarakat dalam pengawasan dan pengembangan sektor pendidikan.
+
+      Fitur Utama WebGIS yakni Peta Interaktif: Menampilkan lokasi sekolah dari berbagai jenjang pendidikan (SD, SMP, SMA) di seluruh kecamatan di Cimahi, Filter Fasilitas: Pengguna dapat menyaring sekolah berdasarkan jenjang dan kecamatan, Layer Peta: Menyediakan lapisan data seperti jaringan jalan, buffer radius 500 meter, dan titik fasilitas pendidikan, Statistik Visual: Grafik batang yang menunjukkan jumlah fasilitas pendidikan per kecamatan, Peta 3D: Integrasi dengan ArcGIS WebScene untuk menampilkan visualisasi spasial dalam bentuk tiga dimensi.</p>
+  </section>
+
+  <!-- Peta -->
+  <section id="peta" class="section card">
+    <h2>Peta Interaktif</h2>
+    <div class="map-container">
+      <iframe src="peta/index.html" width="100%" height="600" style="border:none; border-radius:12px;"></iframe>
+    </div>
+  </section>
+
+<!-- Peta 3D -->
+<section id="peta3d" class="section card">
+  <h2>Peta 3D ArcGIS</h2>
+  <p>Visualisasi 3D fasilitas pendidikan tersedia melalui WebScene ArcGIS berikut:</p>
+  <a href="https://www.arcgis.com/home/webscene/viewer.html?webscene=6d0c43fe8afe44b3ac61295685c6b303" target="_blank" class="btn-link">
+    Buka Peta 3D
+  </a>
+</section>
+  <!-- Analisis -->
+  <section id="analisis" class="section card">
+    <h2>Statistik Per Kecamatan</h2>
+    <canvas id="chartKecamatan" height="180"></canvas>
+  </section>
+
+  <!-- Kesimpulan -->
+  <section id="kesimpulan" class="section card">
+    <h2>Kesimpulan</h2>
+    <p>WebGIS ini menunjukkan bahwa sebagian besar fasilitas pendidikan di Kota Cimahi memiliki aksesibilitas yang baik.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="card">
+    <p>Sumber Data: OpenStreetMap, BIG, ArcGIS Online • Dibuat untuk keperluan akademik</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
